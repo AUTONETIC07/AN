@@ -20,7 +20,7 @@ export function Footer() {
           </a>
         </div>
         <div className="text-center text-primary/80 md:text-[10px]">
-          © 2026 AURA-NETIC. ALL SYSTEMS OPERATIONAL.
+          © 2026 AUTO NETIC. ALL SYSTEMS OPERATIONAL.
         </div>
       </div>
     </footer>

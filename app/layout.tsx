@@ -15,9 +15,9 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "AURA-NETIC | AI Automation Agency",
+  title: "AUTO NETIC | AI Automation Agency",
   description:
-    "AURA-NETIC designs bespoke AI automation systems and growth workflows."
+    "AUTO NETIC designs bespoke AI automation systems and growth workflows."
 };
 
 export default function RootLayout({

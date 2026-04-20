@@ -12,12 +12,12 @@ export function Logo3D({ className, animated = true }: Logo3DProps) {
     <span
       className={`relative inline-block select-none font-headline font-black uppercase tracking-[-0.04em] text-transparent bg-gradient-to-r from-secondary-fixed-dim via-secondary to-primary bg-clip-text [text-shadow:0_2px_0_rgba(10,19,26,0.65),0_8px_20px_rgba(0,210,253,0.28)] ${className ?? ""}`}
     >
-      AURA-NETIC
+      AUTO NETIC
       <span
         className="pointer-events-none absolute left-0 top-[1px] -z-10 text-secondary-fixed/35 blur-[1px]"
         aria-hidden
       >
-        AURA-NETIC
+        AUTO NETIC
       </span>
     </span>
   );
